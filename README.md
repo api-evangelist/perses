@@ -96,6 +96,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Perses Agentic Access](https://apis.io/agentic-access/perses/perses-agentic-access/)
 
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Dashboard](https://apis.io/schemas/perses/perses-dashboard/)
+- [Datasource](https://apis.io/schemas/perses/perses-datasource/)
+- [Project](https://apis.io/schemas/perses/perses-project/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Perses Context](https://apis.io/jsonld/perses/perses-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -106,10 +120,17 @@ Postman and Open Collection request collections.
 - [Perses Dashboards Global Datasources API](https://apis.io/collections/perses/open-perses-global-datasources-api/)
 - [Perses Dashboards Projects API](https://apis.io/collections/perses/open-perses-projects-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Perses API Rules](https://apis.io/rules/perses/perses-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Perses Authentication](https://apis.io/security/perses/perses-authentication/)
 - [Perses Domain Security](https://apis.io/security/perses/perses-domain-security/)
 
 #### Plans and pricing (1)
@@ -136,24 +157,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://perses.dev/)
 - [Documentation](https://perses.dev/perses/docs/)
+- [Getting started](https://perses.dev/docs/perses/latest/getting-started)
 - [API reference](https://perses.dev/perses/docs/api/)
 - [Blog](https://perses.dev/blog/)
 - [GitHub](https://github.com/perses)
 
 ## API Evangelist rating
 
-**Kin Score 21.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 56.7 |
-| Contract quality | 41.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 7.9 |
+| Contract quality | 47.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 6.4 |
 
-**Agent readiness 18.5** — agent-aware
+**Agent readiness 19.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,8 +198,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/perses/](https://apis.io/providers/perses/).
 
