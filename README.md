@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Perses is an open-source monitoring and dashboarding tool designed as a modern alternative for visualizing time-series data with a focus on performance, extensibility, and GitOps. Perses exposes a REST API for managing dashboards, datasources, ephemeral dashboards, projects, roles, role bindings, secrets, users, variables, plugins, validation, and migrations. It is a CNCF sandbox project.
+Perses is an open-source monitoring and dashboarding tool designed as a modern alternative for visualizing time-series data with a focus on performance, extensibility, and GitOps. It is a CNCF sandbox project that provides a flexible, cloud‑native dashboarding platform supporting Prometheus, Loki, Tempo, and Pyroscope data sources. Perses exposes a comprehensive REST API for managing dashboards, datasources, projects, roles, role bindings, secrets, users, variables, plugins, validation, and migrations, enabling GitOps‑style configuration and automation across observability workloads.
 
 **Areas:** CNCF · Dashboards · Monitoring · Observability · Open Source · Time Series · Visualization
 
